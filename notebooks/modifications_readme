@@ -1,4 +1,4 @@
-Notebook Update Notes
+# Notebook Update Notes
 
 ## Purpose of this update
 
@@ -8,16 +8,16 @@ The notebook was revised to make the modelling process clearer, keep the test se
 
 ### 1. Data splitting and feature preparation
 
-- The dataset is split into training (80%) and testing (20%) sets before the modelling features are prepared.
-- The `obese_smoker` feature is created separately for the training and testing data from `smoker` and `bmi` only.
-- The same feature-preparation function is applied to both sets.
-- The test feature columns are aligned with the training feature columns after one-hot encoding `region`.
+* The dataset is split into training (80%) and testing (20%) sets before the modelling features are prepared.
+* The `obese_smoker` feature is created separately for the training and testing data from `smoker` and `bmi` only.
+* The same feature-preparation function is applied to both sets.
+* The test feature columns are aligned with the training feature columns after one-hot encoding `region`.
 
 ### 2. Candidate-feature check
 
-- The modelling section checks the smoking and BMI groups using the training set.
-- This check supports testing `obese_smoker` as an additional feature.
-- The feature itself does not use `charges` in its calculation; it is based on smoking status and the BMI threshold of 30.
+* The modelling section checks the smoking and BMI groups using the training set.
+* This check supports testing `obese_smoker` as an additional feature.
+* The feature itself does not use `charges` in its calculation; it is based on smoking status and the BMI threshold of 30.
 
 ### 3. Model comparison
 
@@ -31,15 +31,15 @@ The notebook reports training R², test R², test MAE and test RMSE.
 
 ### 4. Cross-validation
 
-- Five-fold cross-validation is run on `X_train` and `y_train` only.
-- The test set is reserved for the final evaluation and is not included in the cross-validation calls.
-- Mean and standard deviation of CV R², and mean CV MAE, are reported.
+* Five-fold cross-validation is run on `X_train` and `y_train` only.
+* The test set is reserved for the final evaluation and is not included in the cross-validation calls.
+* Mean and standard deviation of CV R², and mean CV MAE, are reported.
 
 ### 5. Exploratory chart changes
 
 The previous four-panel boxplot used one shared vertical scale for smoking, sex, region and number of children. It has been replaced with two figures:
 
-- `fig4a_charges_by_smoking.png`: a larger, separate boxplot for smoking status.
-- `fig4b_charges_by_other_factors.png`: a three-panel figure for sex, region and number of children, with independent vertical scales.
+* `fig4a_charges_by_smoking.png`: a larger, separate boxplot for smoking status.
+* `fig4b_charges_by_other_factors.png`: a three-panel figure for sex, region and number of children, with independent vertical scales.
 
 This makes the smoking difference easier to see and gives the smaller differences in the other groups more room on their respective plots.
