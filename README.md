@@ -13,13 +13,18 @@ Medical insurance costs vary widely across individuals depending on age, lifesty
 ## 3. Team Members & Pair Responsibilities
 Each teammate owns a separate file to keep our workflow organized and prevent merge conflicts.
 
-## 3. Team Members & Pair Responsibilities
-Each member owns an isolated file or section to prevent merge conflicts and ensure clean GitHub contributions.
+## 3. Team Members
 
-| Pair | Shared Task | Partner A (Name & GitHub) | Partner B (Name & GitHub) | Assigned Files / Deliverables |
-| :--- | :--- | :--- | :--- | :--- |
-| **Pair 1** | **Data Cleaning & Organizing** | Leticia (`@noonooleticia-png`) | Lonimi (`@oluwalonimi-tech`) | `notebooks/01_data_cleaning.ipynb`, `notebooks/02_data_grouping.ipynb` |
-| **Pair 2** | **Charts & Visual Insights** | umarimran86 (`@username`) | ANYANWU THADDEUS ONYEMAECHI (`@Thaddeus2505`) and Njimogu Oluchi Joy (`Joyousjoy21`)  | `notebooks/03_charts_smoking.ipynb`, `notebooks/04_charts_demographics.ipynb`, `figures/` |
-| **Pair 3** | **Prediction Models & Comparison** | Eseoghene (`@thjosephisrael`) | Precious Chukwudi (`preciousc487-eng`) | `notebooks/05_model_linear.ipynb`, `notebooks/06_model_forest.ipynb` |
-| **Pair 4** | **Plain-English Report (Medium)** | Abisola Salami(`@phenomenabisola`) | Tiana’s Lure (`@christiana-techpro`) | Published Medium Report (800–1,200 words + ≥3 charts) |
-| **Pair 5** | **Slides, Final Notebook & Submission** | Mongou Loic (`@mongou4`) | Ukwuani Emmanuel Izuchukwu (`@macbenson`) | `notebooks/00_master_capstone.ipynb`, Presentation Slides (8–10 slides), Final Submission |
+The project was completed by the following team members:
+
+1. **Leticia** — GitHub: [@noonooleticia-png](https://github.com/noonooleticia-png)
+2. **Lonimi** — GitHub: [@oluwalonimi-tech](https://github.com/oluwalonimi-tech)
+3. **Umar Imran** — GitHub: [@umarimran86](https://github.com/umarimran86)
+4. **Anyanwu Thaddeus Onyemaechi** — GitHub: [@Thaddeus2505](https://github.com/Thaddeus2505)
+5. **Njimogu Oluchi Joy** — GitHub: [@Joyousjoy21](https://github.com/Joyousjoy21)
+6. **Eseoghene** — GitHub: [@thjosephisrael](https://github.com/thjosephisrael)
+7. **Precious Chukwudi** — GitHub: [@preciousc487-eng](https://github.com/preciousc487-eng)
+8. **Abisola Salami** — GitHub: [@phenomenabisola](https://github.com/phenomenabisola)
+9. **Tiana’s Lure** — GitHub: [@christiana-techpro](https://github.com/christiana-techpro)
+10. **Mongou Loic** — GitHub: [@mongou4](https://github.com/mongou4)
+11. **Ukwuani Emmanuel Izuchukwu** — GitHub: [@macbenson](https://github.com/macbenson)
