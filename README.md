@@ -10,21 +10,18 @@ Medical insurance costs vary widely across individuals depending on age, lifesty
 * **Size:** 1,338 records and 7 columns (`age`, `sex`, `bmi`, `children`, `smoker`, `region`, `charges`)
 * **Target Variable:** `charges` (annual individual medical costs billed by health insurance, in USD)
 
-## 3. Team Members & Pair Responsibilities
-Each teammate owns a separate file to keep our workflow organized and prevent merge conflicts.
-
 ## 3. Team Members
 
 The project was completed by the following team members:
 
-1. **Leticia** — GitHub: [@noonooleticia-png](https://github.com/noonooleticia-png)
-2. **Lonimi** — GitHub: [@oluwalonimi-tech](https://github.com/oluwalonimi-tech)
-3. **Umar Imran** — GitHub: [@umarimran86](https://github.com/umarimran86)
-4. **Anyanwu Thaddeus Onyemaechi** — GitHub: [@Thaddeus2505](https://github.com/Thaddeus2505)
-5. **Njimogu Oluchi Joy** — GitHub: [@Joyousjoy21](https://github.com/Joyousjoy21)
-6. **Eseoghene** — GitHub: [@thjosephisrael](https://github.com/thjosephisrael)
-7. **Precious Chukwudi** — GitHub: [@preciousc487-eng](https://github.com/preciousc487-eng)
-8. **Abisola Salami** — GitHub: [@phenomenabisola](https://github.com/phenomenabisola)
-9. **Tiana’s Lure** — GitHub: [@christiana-techpro](https://github.com/christiana-techpro)
-10. **Mongou Loic** — GitHub: [@mongou4](https://github.com/mongou4)
-11. **Ukwuani Emmanuel Izuchukwu** — GitHub: [@macbenson](https://github.com/macbenson)
+1. **Mongou Loic** — GitHub: [@mongou4](https://github.com/mongou4)
+2. **Ukwuani Emmanuel Izuchukwu** — GitHub: [@macbenson](https://github.com/macbenson)
+3. **Leticia** — GitHub: [@noonooleticia-png](https://github.com/noonooleticia-png)
+4. **Lonimi** — GitHub: [@oluwalonimi-tech](https://github.com/oluwalonimi-tech)
+5. **Anyanwu Thaddeus Onyemaechi** — GitHub: [@Thaddeus2505](https://github.com/Thaddeus2505)
+6. **Njimogu Oluchi Joy** — GitHub: [@Joyousjoy21](https://github.com/Joyousjoy21)
+7. **Eseoghene** — GitHub: [@thjosephisrael](https://github.com/thjosephisrael)
+8. **Precious Chukwudi** — GitHub: [@preciousc487-eng](https://github.com/preciousc487-eng)
+9. **Abisola Salami** — GitHub: [@phenomenabisola](https://github.com/phenomenabisola)
+10. **Tiana’s Lure** — GitHub: [@christiana-techpro](https://github.com/christiana-techpro)
+11. **Umar Imran** — GitHub: 
