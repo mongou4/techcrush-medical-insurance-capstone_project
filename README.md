@@ -24,7 +24,7 @@ The project was completed by the following team members:
 7. **Eseoghene** — GitHub: [@thjosephisrael](https://github.com/thjosephisrael)
 8. **Precious Chukwudi** — GitHub: [@preciousc487-eng](https://github.com/preciousc487-eng)
 9. **Abisola Salami** — GitHub: [@phenomenabisola](https://github.com/phenomenabisola)
-10. **Tiana’s Lure** — GitHub: [@christiana-techpro](https://github.com/christiana-techpro)
+10. **Emeto Peace** — GitHub: [@christiana-techpro](https://github.com/christiana-techpro)
 11. **Umar Imran** — GitHub: [@imranumarmansur](https://github.com/imranumarmansur)
 
 ## 4. Approach
